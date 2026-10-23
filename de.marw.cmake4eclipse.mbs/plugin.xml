@@ -128,7 +128,7 @@
     <provider
           class="de.marw.cmake4eclipse.mbs.internal.JsonCompilationDatabaseParser"
           id="cmake4eclipse.lsp.CompileCommandsJsonParser"
-          name="CMake Compilation DB"
+          name="CMake JSON Compilation Database Parser"
           prefer-non-shared="true">
     </provider>
  </extension>
