@@ -1,9 +1,10 @@
 # Cmake4eclipse Change Log
 
-## 5.2.0 (2026-09-19)
+## 5.2.0 (2026-12-03)
 ### Changes
 - Enhancement: add "Build Selected File(s)" context menu action, analogous to the same-named action for classic
   Makefile-based Managed Build projects.
+- Fix #210: add support of fastbuild generator
 
 ## 5.1.0 (2025-10-22)
 ### Changes
@@ -352,42 +353,42 @@ CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
 
 ---
 ## Ancient Releases (the googlecode era)
-These can be found at <a href='https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/'>https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/</a> .<br>
-Do not forget to add the trailing <b>!/</b> to the repository URL!
+These can be found at <https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/>.<br>
+Do not forget to add the trailing **!/** to the repository URL!
 
 ### 1.3.2 (2015-03-27)
 #### Repository URL
-`jar:https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.3.2.zip!/`
+`jar:https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.3.2.zip!/`
 #### System Requirements
 CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
 
 ### 1.3.1 (2015-01-21)
 #### Repository URL
-`jar:https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.3.1.zip!/`
+`jar:https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.3.1.zip!/`
 #### System Requirements
 CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
 
 ### 1.3.0 (2014-12-20)
 #### Repository URL
-`jar:https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.3.0.zip!/`
+`jar:https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.3.0.zip!/`
 #### System Requirements
 CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
 
 ### 1.1.0 / 1.2.0.201404092022 (2014-04-09)
 #### Repository URL
-`jar:https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.1.0.zip!/`
+`jar:https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.1.0.zip!/`
 #### System Requirements
 CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
 
 ### 1.0.0 (2014-03-07)
 #### Repository URL
-`jar:https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.0.0.zip!/`
+`jar:https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-1.0.0.zip!/`
 #### System Requirements
  CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
 
 ### 0.1.0-SNAPSHOT (2013-11-24) 
 #### Repository URL
-`jar:https://googledrive.com/host/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-Update-0.1.0-SNAPSHOT.zip!/`
+`jar:https://drive.google.com/drive/folders/0B-QU1Qnto3huZUZ0QUdxM01pR0U/cmake4eclipsecdt-Update-0.1.0-SNAPSHOT.zip!/`
 #### System Requirements
  CDT v 8.1.0 or higher and Eclipse v 3.8.0 (Juno) or higher
  
